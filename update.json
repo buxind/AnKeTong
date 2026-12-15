@@ -1,9 +1,9 @@
 {
-  "versionCode": 63,
-  "versionName": "0.6.14",
-  "apkUrl": "https://pay.zdxw.store/anketong/AnKeTong-0.6.14.apk",
-  "mirrorUrl": "https://github.com/buxind/AnKeTong/releases/download/v0.6.14/AnKeTong-0.6.14.apk",
-  "size": 16463232,
+  "versionCode": 64,
+  "versionName": "0.6.15",
+  "apkUrl": "https://pay.zdxw.store/anketong/AnKeTong-0.6.15.apk",
+  "mirrorUrl": "https://github.com/buxind/AnKeTong/releases/download/v0.6.15/AnKeTong-0.6.15.apk",
+  "size": 16727265,
   "publishedAt": "2026-12-16",
-  "notes": "1. 更新源升级为自有服务器 + GitHub 双通道，自动切换更稳定\n2. 优化检查更新与自动推送体验"
+  "notes": "1. 登录页新增非官方第三方开源客户端说明与 GitHub 开源仓库入口\n2. 登录页新增当前版本展示与检查更新入口\n3. 优化登录页小屏及键盘弹出时的滚动适配"
 }
