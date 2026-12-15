@@ -51,11 +51,10 @@ jobs:
                       os.remove(dest)
           else:
               raise SystemExit(f"all download sources failed: {last}")
-          with open(os.environ['GITHUB_ENV'], 'a', encoding='utf-8') as f:
-              f.write(f"VERSION={ver}\n")
-          with open('release-notes.txt', 'w', encoding='utf-8') as f:
-              f.write(m.get('notes') or f"安科通 {ver}")
+          open('version.txt', 'w', encoding='utf-8').write(ver)
+          open('release-notes.txt', 'w', encoding='utf-8').write(m.get('notes') or f"安科通 {ver}")
           PY
+          VERSION=$(cat version.txt)
           TAG="v${VERSION}"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release upload "$TAG" "AnKeTong-${VERSION}.apk" --clobber
