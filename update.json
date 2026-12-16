@@ -1,9 +1,9 @@
 {
-  "versionCode": 66,
-  "versionName": "0.6.17",
-  "apkUrl": "https://pay.zdxw.store/anketong/AnKeTong-0.6.17.apk",
-  "mirrorUrl": "https://github.com/buxind/AnKeTong/releases/download/v0.6.17/AnKeTong-0.6.17.apk",
-  "size": 16949131,
+  "versionCode": 68,
+  "versionName": "0.6.19",
+  "apkUrl": "https://pay.zdxw.store/anketong/AnKeTong-0.6.19.apk",
+  "mirrorUrl": "https://github.com/buxind/AnKeTong/releases/download/v0.6.19/AnKeTong-0.6.19.apk",
+  "size": 17061368,
   "publishedAt": "2026-12-16",
-  "notes": "1. 设置页新增「后台常驻」开关，开启后约每 30 分钟在后台刷新课表与校园卡余额\n2. 新增后台刷新权限引导，可一键允许忽略电池优化\n3. 校园卡余额改为本地缓存，打开 App 即可直接查看"
+  "notes": "本次更新，解决了一些已知问题"
 }
